@@ -180,10 +180,3 @@ Pour lister les appareils disponibles (émulateurs, navigateurs, etc.) :
 flutter devices
 ```
 
-## Pistes d'amélioration
-
-- Mode solo contre une IA (algorithme minimax / élagage alpha-bêta)
-- Suggestion visuelle des coups possibles sur le plateau
-- Historique des coups et fonction "annuler"
-- Sauvegarde de partie et statistiques de victoires
-- Jeu en ligne entre deux appareils
