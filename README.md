@@ -164,7 +164,7 @@ Multiplateforme : Android, iOS, Web, Windows, macOS et Linux (dossiers de config
 
 ```bash
 # 1. Cloner le dépôt
-git clone https://github.com/<ton-pseudo>/reversi.git
+git clone https://github.com/MoayeGrace/reversi.git
 cd reversi
 
 # 2. Installer les dépendances
